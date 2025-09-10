@@ -1,0 +1,262 @@
+.robot{
+    border: 2px solid black;
+    width: 370px;
+    height: 580px;
+    position: relative;
+    top: 150px;
+    left: 150px;
+}
+.head{
+    border: 2px solid pink;
+    width: 200px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    border-radius: 120px 120px 0 0;
+    background-color: pink;
+    transition: width 1s;
+     
+    
+    
+    
+}
+.heads{
+    border: 2px;
+    width: 350px;
+    height: 155px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 15px;
+    
+}
+
+.eye1{
+    border: 2px solid pink;
+    width: 30px;
+    height: 30px;
+    position: relative;
+    top: 80px;
+    left: 60px;
+    border-radius: 100px;
+    background-color: white;
+}
+.eye2{
+    border: 2px solid pink;
+    width: 30px;
+    height: 30px;
+    position: relative;
+    right: 60px;
+    top: 80px;
+    border-radius: 100px;
+    background-color: white;
+    
+}
+.eyes{
+    display: flex;
+    justify-content:space-between
+}
+.bodies{
+    border: 2px;
+    height: 250px;
+    width: 350px;
+    position:relative;
+    top: 20px;
+    left: 10px;
+}
+.body{
+    border: 2px solid pink;
+    height: 230px;
+    width: 200px;
+    position:relative;
+    top: 10px;
+    left:65px;
+    border-radius: 0 0 60px 60px;
+    background-color: pink;
+
+}
+.hand1{
+    height: 150px;
+    width: 30px;
+    border: 2px solid pink;
+    position: relative;
+    bottom: 220px;
+    left: 10px;
+    background-color: pink;
+    border-radius: 40px 40px 40px 40px;
+    transition: width 5s;
+    transform: rotate(360deg);
+}
+.hand2{
+    height: 150px;
+    width: 30px;
+    border: 2px solid pink;
+    position: relative;
+    bottom: 370px;
+    left: 290px;
+    background-color: pink;
+    border-radius: 40px 40px 40px 40px;
+
+}
+.leg1{
+    height: 150px;
+    width: 30px;
+    border: 2px solid pink;
+    position: relative;
+    bottom: 25px;
+    left: 210px;
+    background-color: pink;
+    border-radius: 40px 40px 40px 40px;
+}
+.leg2{
+    height: 150px;
+    width: 30px;
+    border: 2px solid pink;
+    position: relative;
+    bottom: 180px;
+    left: 110px;
+    background-color: pink;
+    border-radius: 40px 40px 40px 40px;
+}
+
+.robot:hover .head{
+    animation: head 1s ease infinite;
+}
+
+.robot:hover .body{
+
+    animation: body 1s infinite;
+}
+
+@keyframes head{
+    0%{
+        width: 200px;
+    }
+    50%{
+        width: 250px;
+    }
+    100%{
+        width: 200px;
+    }
+}
+
+@keyframes body{
+    0%{
+        transform: rotate(0deg);
+        border-radius: 20%;
+    }
+    100%{
+        transform: rotate(180deg);
+        border-radius: 20%;
+
+    }
+    /* 100%{
+        transform: rotate(0deg);
+        border-radius: 20%;
+
+    } */
+}
+.robot:hover .hand1{
+    animation: hand1 1s infinite;
+}
+
+@keyframes hand1{
+    0%{
+        transform-origin: top;
+        transform: rotate(0deg);
+        border-radius: 20px;
+    }
+    50%{
+        transform: rotate(90deg);
+        border-radius: 20px;
+    }
+    100%{
+        transform: rotate(0deg);
+        transform-origin: top;
+        border-radius: 20px;
+}
+}
+.robot:hover .hand2{
+    animation: hand2 1s infinite;
+}
+
+@keyframes hand2{
+    0%{
+        transform-origin: top;
+        transform: rotate(0deg);
+        border-radius: 20px;
+    }
+    50%{
+        transform: rotate(-90deg);
+        border-radius: 20px;
+    }
+    100%{
+        transform: rotate(0deg);
+        transform-origin: top;
+        border-radius: 20px;
+}
+}
+
+.robot:hover .leg1{
+    animation: leg1 1s infinite;
+}
+@keyframes leg1{
+    0%{
+        transform-origin: top;
+        transform: rotate(0deg);
+        border-radius: 20px;
+    }50%{
+        transform: rotate(-20deg);
+        border-radius: 20px;
+    }100%
+    {
+        transform-origin: top;
+        transform: rotate(0deg);
+        border-radius: 20px;
+
+    }
+}
+
+.robot:hover .leg2{
+    animation: leg2 1s infinite;
+}
+@keyframes leg2{
+    0%{
+        transform: rotate(0deg);
+    }50%{
+        transform: rotate(20deg);
+    }100%
+    {  
+        transform: rotate(0deg);
+        
+    }
+}
+
+.robot:hover .eye1{
+    animation: eye1 1s infinite;
+}
+@keyframes eye1{
+    0%{
+        transform: translate(0px);
+    }
+    50%{
+        transform: translate(-20px);
+    }
+    100%{
+        transform: translate(0px);
+    }
+}
+.robot:hover .eye2{
+    animation: eye2 1s infinite;
+}
+@keyframes eye2{
+    0%{
+        transform: translate(0px);
+    }
+    50%{
+        transform: translate(-20px);
+    }
+    100%{
+        transform: translate(0px);
+    }
+}
